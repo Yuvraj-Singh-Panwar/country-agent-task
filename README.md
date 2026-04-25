@@ -38,14 +38,12 @@ Final Answer + Data Card
 ```
 country-agent/
 ├── frontend/
-│   ├── index.html       ← Beautiful UI (open directly in browser)
-│   └── agent.js         ← Full LangGraph-style pipeline in JavaScript
+│   ├── src/App.jsx       ← Beautiful UI 
+
 ├── backend/
 │   ├── agent.py         ← Python LangGraph pipeline
 │   ├── server.py        ← FastAPI REST server
 │   └── requirements.txt
-├── docs/
-│   └── architecture.md
 └── README.md
 ```
 
